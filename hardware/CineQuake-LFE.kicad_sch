@@ -2655,10 +2655,10 @@
 		(uuid "8153c949-0e2f-401e-bcfd-09f884c70962")
 	)
 	(junction
-		(at 175.26 54.61)
+		(at 38.1 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8c83eb08-6dc9-4822-bcdb-ba6b89e692a3")
+		(uuid "8273e12a-9c3f-4ed9-8229-74449f3f4778")
 	)
 	(junction
 		(at 36.83 60.96)
@@ -2679,10 +2679,10 @@
 		(uuid "91ad6441-2eab-4148-be79-7198ef6b34e5")
 	)
 	(junction
-		(at 38.1 80.01)
+		(at 181.61 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "9e38a959-5e4a-45f2-959f-abd86eefa707")
+		(uuid "9921b7e9-de40-4e0e-a732-4b396cdaf8c4")
 	)
 	(junction
 		(at 163.83 52.07)
@@ -2798,7 +2798,17 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 44.45) (xy 189.23 44.45)
+			(xy 50.8 72.39) (xy 50.8 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b62497d-08cd-4fc8-8990-124355c5d5b1")
+	)
+	(wire
+		(pts
+			(xy 181.61 44.45) (xy 189.23 44.45)
 		)
 		(stroke
 			(width 0)
@@ -2935,16 +2945,6 @@
 			(type default)
 		)
 		(uuid "1abb550b-ca8b-4307-8033-1a29c50da506")
-	)
-	(wire
-		(pts
-			(xy 38.1 72.39) (xy 38.1 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1b379a91-2f20-4061-b5f2-75d9b3f0a62d")
 	)
 	(wire
 		(pts
@@ -3088,7 +3088,7 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 81.28) (xy 38.1 81.28)
+			(xy 31.75 80.01) (xy 38.1 80.01)
 		)
 		(stroke
 			(width 0)
@@ -3378,7 +3378,7 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 52.07) (xy 175.26 44.45)
+			(xy 181.61 52.07) (xy 181.61 44.45)
 		)
 		(stroke
 			(width 0)
@@ -3495,16 +3495,6 @@
 			(type default)
 		)
 		(uuid "5f4d9d08-3c55-4098-a4aa-bcc07e74c012")
-	)
-	(wire
-		(pts
-			(xy 38.1 87.63) (xy 38.1 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "61dfecc5-0408-48cd-ad2c-806f51651926")
 	)
 	(wire
 		(pts
@@ -3635,6 +3625,16 @@
 			(type default)
 		)
 		(uuid "6a2c3abd-12a0-40b2-b504-6562cc1fc5c0")
+	)
+	(wire
+		(pts
+			(xy 38.1 87.63) (xy 38.1 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b272474-7c1e-4faf-b738-04135ff4b1f3")
 	)
 	(wire
 		(pts
@@ -3918,16 +3918,6 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 64.77) (xy 43.18 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "87a600be-02be-4768-bfdb-805bfacbacc2")
-	)
-	(wire
-		(pts
 			(xy 88.9 96.52) (xy 88.9 99.06)
 		)
 		(stroke
@@ -3945,6 +3935,16 @@
 			(type default)
 		)
 		(uuid "88436dee-d782-4927-b378-08d9c66c20c2")
+	)
+	(wire
+		(pts
+			(xy 50.8 74.93) (xy 46.99 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89f62363-b631-4937-a260-76be9ef85955")
 	)
 	(wire
 		(pts
@@ -4198,7 +4198,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 81.28) (xy 38.1 80.01)
+			(xy 38.1 72.39) (xy 38.1 80.01)
 		)
 		(stroke
 			(width 0)
@@ -4278,7 +4278,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 54.61) (xy 175.26 54.61)
+			(xy 173.99 54.61) (xy 181.61 54.61)
 		)
 		(stroke
 			(width 0)
@@ -4648,6 +4648,16 @@
 	)
 	(wire
 		(pts
+			(xy 31.75 60.96) (xy 31.75 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7b73bf8-7bf4-4698-8e2f-817eefd9cf46")
+	)
+	(wire
+		(pts
 			(xy 22.86 35.56) (xy 22.86 34.29)
 		)
 		(stroke
@@ -4708,16 +4718,6 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 54.61) (xy 175.26 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f646ddf8-f1d4-44d0-8edd-eab8c8be7786")
-	)
-	(wire
-		(pts
 			(xy 44.45 36.83) (xy 44.45 35.56)
 		)
 		(stroke
@@ -4766,16 +4766,6 @@
 		)
 		(uuid "fb469604-5c24-4323-b027-996805150431")
 	)
-	(wire
-		(pts
-			(xy 31.75 73.66) (xy 31.75 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ffc8cae5-adc0-4e8c-8678-87c38fe5ccff")
-	)
 	(label "+9V"
 		(at 170.18 52.07 0)
 		(effects
@@ -4817,7 +4807,7 @@
 		(uuid "7fd86574-8cbf-4b48-a2b0-f23e7f580b34")
 	)
 	(label "COMP_PLUS"
-		(at 31.75 64.77 0)
+		(at 31.75 68.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4835,16 +4825,6 @@
 			(justify left bottom)
 		)
 		(uuid "909f362d-5230-4db6-b441-9ca5c964e047")
-	)
-	(label "COMP_AC"
-		(at 38.1 77.47 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "97ecb284-1933-4f77-9d07-6325ec07ebe8")
 	)
 	(label "SK1_MID"
 		(at 60.96 82.55 0)
@@ -5010,7 +4990,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 177.8 54.61 0)
+		(at 181.61 54.61 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -5021,7 +5001,7 @@
 		(dnp no)
 		(uuid "0e47bb14-e587-4076-9608-a8c1c1360d94")
 		(property "Reference" "#FLG02"
-			(at 177.8 56.515 0)
+			(at 181.61 56.515 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5032,7 +5012,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 177.8 59.69 0)
+			(at 181.61 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5042,7 +5022,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 177.8 54.61 0)
+			(at 181.61 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5053,7 +5033,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 177.8 54.61 0)
+			(at 181.61 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5064,7 +5044,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 177.8 54.61 0)
+			(at 181.61 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5792,13 +5772,13 @@
 			)
 		)
 		(pin "3"
-			(uuid "252b0454-1a54-4a72-b30c-7a8d2e94839c")
+			(uuid "252b0454-1a54-4a72-b30c-7a8d2e94839d")
 		)
 		(pin "2"
-			(uuid "9a94a923-4d75-4f24-8e9d-1720abf65c30")
+			(uuid "9a94a923-4d75-4f24-8e9d-1720abf65c31")
 		)
 		(pin "1"
-			(uuid "593135b0-fc08-4f36-9046-147e3b598d27")
+			(uuid "593135b0-fc08-4f36-9046-147e3b598d28")
 		)
 		(pin "5"
 			(uuid "96d9f976-0eb0-4570-919f-6cbca7db5aed")
@@ -5810,10 +5790,10 @@
 			(uuid "31e578f6-e866-4385-bd0a-719ba9f920c5")
 		)
 		(pin "4"
-			(uuid "f798cedb-ca47-4b45-b025-08a774e83b75")
+			(uuid "f798cedb-ca47-4b45-b025-08a774e83b77")
 		)
 		(pin "8"
-			(uuid "314bf43a-f1d6-468b-8edb-7aeb6dac4e15")
+			(uuid "314bf43a-f1d6-468b-8edb-7aeb6dac4e17")
 		)
 		(instances
 			(project "CineQuake-LFE"
@@ -6274,7 +6254,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 39.37 64.77 0)
+		(at 46.99 74.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6285,7 +6265,7 @@
 		(fields_autoplaced yes)
 		(uuid "2f29dd74-de17-4b95-ab39-a154939af911")
 		(property "Reference" "#PWR09"
-			(at 39.37 71.12 0)
+			(at 46.99 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6296,7 +6276,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 39.37 69.85 0)
+			(at 46.99 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6306,7 +6286,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 39.37 64.77 0)
+			(at 46.99 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6317,7 +6297,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 39.37 64.77 0)
+			(at 46.99 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6328,7 +6308,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 39.37 64.77 0)
+			(at 46.99 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6352,7 +6332,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 43.18 68.58 0)
+		(at 46.99 72.39 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6363,29 +6343,27 @@
 		(fields_autoplaced yes)
 		(uuid "356b3836-6d79-4d09-bbee-ab202186725b")
 		(property "Reference" "R7"
-			(at 45.72 67.3099 0)
+			(at 46.99 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "100k"
-			(at 45.72 69.8499 0)
+		(property "Value" "1k"
+			(at 46.99 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 41.402 68.58 90)
+			(at 46.99 70.612 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6396,7 +6374,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 43.18 68.58 0)
+			(at 46.99 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6407,7 +6385,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 43.18 68.58 0)
+			(at 46.99 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7086,25 +7064,25 @@
 			)
 		)
 		(pin "2"
-			(uuid "57d3a20c-904a-443c-bcca-9d93b38d715a")
+			(uuid "57d3a20c-904a-443c-bcca-9d93b38d715b")
 		)
 		(pin "4"
 			(uuid "54038a96-a187-44e1-ad19-a1d384549fc5")
 		)
 		(pin "3"
-			(uuid "05f49adf-4764-4781-be90-ece2056f7229")
+			(uuid "05f49adf-4764-4781-be90-ece2056f722a")
 		)
 		(pin "1"
-			(uuid "2a5f8d79-a3b3-4b9b-9a48-41ee42a75605")
+			(uuid "2a5f8d79-a3b3-4b9b-9a48-41ee42a75606")
 		)
 		(pin "6"
-			(uuid "92ea7e4a-8e07-43c9-9ecf-3cbb729c4bbf")
+			(uuid "92ea7e4a-8e07-43c9-9ecf-3cbb729c4bc0")
 		)
 		(pin "7"
-			(uuid "710dac16-2bb2-4bfc-930e-3aef07068a1b")
+			(uuid "710dac16-2bb2-4bfc-930e-3aef07068a1c")
 		)
 		(pin "5"
-			(uuid "f12f9393-a97a-48e5-8502-e30bacec0244")
+			(uuid "f12f9393-a97a-48e5-8502-e30bacec0245")
 		)
 		(pin "8"
 			(uuid "8b99bc3d-f4d0-469c-8a5b-afb6bfc56ea0")
@@ -7427,6 +7405,88 @@
 			(project "CineQuake-LFE"
 				(path "/8ab1d387-e7db-44e3-a4fe-73ddfce440db"
 					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 38.1 83.82 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "60c00e0a-a4ff-4e60-a420-7dc80ac88eb3")
+		(property "Reference" "C5"
+			(at 41.91 83.4389 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10uF 25V"
+			(at 41.91 85.9789 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
+			(at 37.1348 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 38.1 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "49998161-6ff5-49ed-bc6b-48d975abc3d1")
+		)
+		(pin "1"
+			(uuid "a28dcb4d-fc0d-41fe-9e71-fc8e38f5a13b")
+		)
+		(instances
+			(project "CineQuake-LFE"
+				(path "/8ab1d387-e7db-44e3-a4fe-73ddfce440db"
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -7763,7 +7823,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
-		(at 180.34 52.07 0)
+		(at 186.69 52.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7774,7 +7834,7 @@
 		(fields_autoplaced yes)
 		(uuid "88f4fb4a-d411-4ae2-b516-f09e4606cdaf")
 		(property "Reference" "BT1"
-			(at 182.88 52.0699 0)
+			(at 189.23 52.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7785,7 +7845,7 @@
 			)
 		)
 		(property "Value" "9V_Snap"
-			(at 182.88 54.6099 0)
+			(at 189.23 54.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7796,7 +7856,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 180.34 52.07 0)
+			(at 186.69 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7807,7 +7867,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 180.34 52.07 0)
+			(at 186.69 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7818,7 +7878,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 180.34 52.07 0)
+			(at 186.69 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8005,7 +8065,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 170.18 54.61 0)
+		(at 173.99 54.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8016,7 +8076,7 @@
 		(fields_autoplaced yes)
 		(uuid "8a6e4388-69e6-4c6a-8b0d-b3f8c4d94415")
 		(property "Reference" "#PWR01"
-			(at 170.18 60.96 0)
+			(at 173.99 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8027,7 +8087,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 170.18 59.69 0)
+			(at 173.99 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8037,7 +8097,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 170.18 54.61 0)
+			(at 173.99 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8048,7 +8108,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 170.18 54.61 0)
+			(at 173.99 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8059,7 +8119,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 170.18 54.61 0)
+			(at 173.99 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8312,88 +8372,6 @@
 			(project "CineQuake-LFE"
 				(path "/8ab1d387-e7db-44e3-a4fe-73ddfce440db"
 					(reference "R15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 31.75 77.47 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9943569b-1b7b-4540-a44c-8a234056cfa7")
-		(property "Reference" "R16"
-			(at 34.29 76.1999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "1k"
-			(at 34.29 78.7399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 33.528 77.47 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 31.75 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 31.75 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "4a5368f4-3f1c-44e0-baec-2754bff8c21e")
-		)
-		(pin "1"
-			(uuid "3b2e1dfc-7ad0-4f85-9f12-f33e46f19797")
-		)
-		(instances
-			(project "CineQuake-LFE"
-				(path "/8ab1d387-e7db-44e3-a4fe-73ddfce440db"
-					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -8941,28 +8919,28 @@
 			)
 		)
 		(pin "3"
-			(uuid "252b0454-1a54-4a72-b30c-7a8d2e94839d")
+			(uuid "252b0454-1a54-4a72-b30c-7a8d2e94839e")
 		)
 		(pin "2"
-			(uuid "9a94a923-4d75-4f24-8e9d-1720abf65c31")
+			(uuid "9a94a923-4d75-4f24-8e9d-1720abf65c32")
 		)
 		(pin "1"
-			(uuid "593135b0-fc08-4f36-9046-147e3b598d28")
+			(uuid "593135b0-fc08-4f36-9046-147e3b598d29")
 		)
 		(pin "5"
-			(uuid "96d9f976-0eb0-4570-919f-6cbca7db5aee")
+			(uuid "96d9f976-0eb0-4570-919f-6cbca7db5aef")
 		)
 		(pin "6"
-			(uuid "a4d07c8b-e004-462a-9179-356fb21664bd")
+			(uuid "a4d07c8b-e004-462a-9179-356fb21664be")
 		)
 		(pin "7"
-			(uuid "31e578f6-e866-4385-bd0a-719ba9f920c6")
+			(uuid "31e578f6-e866-4385-bd0a-719ba9f920c7")
 		)
 		(pin "4"
-			(uuid "f798cedb-ca47-4b45-b025-08a774e83b76")
+			(uuid "f798cedb-ca47-4b45-b025-08a774e83b78")
 		)
 		(pin "8"
-			(uuid "314bf43a-f1d6-468b-8edb-7aeb6dac4e16")
+			(uuid "314bf43a-f1d6-468b-8edb-7aeb6dac4e18")
 		)
 		(instances
 			(project "CineQuake-LFE"
@@ -9479,88 +9457,6 @@
 			(project "CineQuake-LFE"
 				(path "/8ab1d387-e7db-44e3-a4fe-73ddfce440db"
 					(reference "R8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 38.1 83.82 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ced9e25e-27d0-4ec3-b723-5add720d6487")
-		(property "Reference" "C5"
-			(at 41.91 83.4389 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "1uF 50V"
-			(at 41.91 85.9789 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
-			(at 37.1348 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 38.1 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Polarized capacitor"
-			(at 38.1 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f6225652-1644-480c-b0ce-2e34ccaee114")
-		)
-		(pin "2"
-			(uuid "ef64c3d1-0017-47fa-b2fa-5555922dc921")
-		)
-		(instances
-			(project "CineQuake-LFE"
-				(path "/8ab1d387-e7db-44e3-a4fe-73ddfce440db"
-					(reference "C5")
 					(unit 1)
 				)
 			)
