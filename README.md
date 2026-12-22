@@ -39,6 +39,36 @@ Here are the schematic design,
 
 ### PCB Schematic Design files are [here](https://github.com/RaviKachhwaha/CineQuake-LFE/blob/main/hardware) 
 
+## Details of Circuit Design Basis & SPICE Simulation
+
+### Simulation Files & Verified Results (Simulation_output/)
+
+I run it in **KiCad 10.0.5 (ngspice)** on a separate simulation copy (In hardware_Sim folder). and Physical parts (BT1, SW1, MIC1, RV1, M1) all were substituted with VDC, VSIN (DC 6 V, 30 mV peak), fixed resistors (6.7 kOhms + 3.3 kOhms → ~0.297 V VREF), and a 43 Ohms resistive motor load. and the reverse-polarity diode D3 (1N4007) remains on the real Zero PCB schematic but it was bypassed solely inside Second Simulation copy by V1 = 8.3 V representing the ~0.7 V drop so ngspice's DC operating-point solver converged cleanly.
+
+* **Op-Amp Models:** TI LMX58_LM2904 for the AC Bode sweep National Semiconductor [LM358.lib](https://github.com/rene-dev/stmbl/blob/master/hw/spice/LM358.lib) for all runs.
+* **AC Frequency Sweep (1 Hz–10 kHz, TI model):**
+  * 40.0 Hz (cinema sub-bass): **+24.4 dB** (~16.6×)
+  * 300 Hz (human voice): **-36.1 dB** (~0.0157×)
+  * Separation: **60.5 dB** (~1,059× weaker at 300 Hz)
+* **Transient — 40 Hz Bass Trigger (LM358.lib, 0–400 ms):**
+  * V(/COMP_PLUS) reaches -447.4 to +488.1 mV (467.8 mV half p-p, 300–400 ms), clearing VREF (~0.297 V) every cycle.
+  * V(/COMP_OUT) pulses cleanly (-0.022 to +7.086 V, 15 pulses, 39.99 Hz, 30.03% duty cycle) with no latch-up.
+  * V(/ENV_TANK) holds 4.618–6.385 V (100–400 ms), saturating Q1 (V(/MOTOR_LOW) ≈ 0.076 V, V(/MOTOR_3V) ≈ 2.905 V).
+  * 43 Ohms motor load receives **2.829 V / 65.79 mA** (186.1 mW); R10 (82 Ohms 1W) dissipates **355.0 mW** (35.5% of its 1 W rating), and Q1 dissipates **5.0 mW**.
+* **Transient — 300 Hz Voice Rejection (LM358.lib, 0–400 ms):**
+  * V(/COMP_PLUS) peaks at 24.51 mV during startup (7.53 ms, still 12.1× below VREF) and settles to **0.465 mV half p-p** (-0.279 to +0.650 mV, 300–400 ms) — **60.1 dB (~1,007×) below 40 Hz**.
+  * V(/COMP_OUT) stays at **-19.7 mV** (LOW), V(/ENV_TANK) stays at **0.389 mV**, and both V(/MOTOR_3V) and V(/MOTOR_LOW) stay flat at **8.300 V** (**0.00 mA**, motor OFF).
+
+### I found Bug & Fixed
+
+In the initial comparator stage (R16 = 1 kOhms, R17 = 100 kOhms, R7 = 100 kOhms, C5 = 1 uF) risked latching U1B Pin 5 near ~3.4 V, which is above the RV1's threshold range. I fixed it by deleted R16 and the redundant COMP_AC label, changed C5 to **10 uF 25V** (+ toward FILT_OUT), and changed R7 to **1 kOhms** (keeping R17 = 100 kOhms).
+
+| 40Hz AC | 300Hz AC | 
+| --- | --- |
+| ![](https://github.com/RaviKachhwaha/CineQuake-LFE/blob/main/docs/images/.png) | ![](https://github.com/RaviKachhwaha/CineQuake-LFE/blob/main/docs/images/.png) | 
+| 40Hz Transient | 300Hz Transient | 
+| ![](https://github.com/RaviKachhwaha/CineQuake-LFE/blob/main/docs/images/.png) | ![](https://github.com/RaviKachhwaha/CineQuake-LFE/blob/main/docs/images/.png) | 
+
 ## Pinout  
 
 This is a general pinout 
@@ -57,7 +87,7 @@ This is a 3D view screenshot of case for board.
 
 3D design files are on Onshape [here](https://cad.onshape.com/documents/4bba22cec4122c4bcc3083e4/w/36bf6bd5371a5c47f1820a45/e/f9805e91552ef832d796fe02?renderMode=0&uiState=6b002dea16bcd8ce7b74e065)
 
-(Credits to KiCad EDA for KiCad 10, Texas Instruments for the LM358N dual op-amp, onsemi for the PN2222A NPN transistor, and Hack Club for funding to make this possible.)
+(Credits to KiCad EDA for KiCad 10, Texas Instruments for the LM358N dual op-amp, [LM358](https://github.com/rene-dev/stmbl/blob/master/hw/spice/LM358.lib) for .lib to make simulation possible, onsemi for the PN2222A NPN transistor, and Hack Club for funding to make this possible.)
 
 ## Why was it made?  
 
