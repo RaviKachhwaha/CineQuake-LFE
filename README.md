@@ -65,9 +65,9 @@ In the initial comparator stage (R16 = 1 kOhms, R17 = 100 kOhms, R7 = 100 kOhms,
 
 | 40Hz AC | 300Hz AC | 
 | --- | --- |
-| ![](https://github.com/RaviKachhwaha/CineQuake-LFE/blob/main/docs/images/.png) | ![](https://github.com/RaviKachhwaha/CineQuake-LFE/blob/main/docs/images/.png) | 
+| ![](https://github.com/RaviKachhwaha/CineQuake-LFE/blob/main/Simulation_output/40Hz_AC_Simulation.png) | ![](https://github.com/RaviKachhwaha/CineQuake-LFE/blob/main/Simulation_output/300Hz_AC_Simulation.png) | 
 | 40Hz Transient | 300Hz Transient | 
-| ![](https://github.com/RaviKachhwaha/CineQuake-LFE/blob/main/docs/images/.png) | ![](https://github.com/RaviKachhwaha/CineQuake-LFE/blob/main/docs/images/.png) | 
+| ![](https://github.com/RaviKachhwaha/CineQuake-LFE/blob/main/Simulation_output/Tran_40Hz_Bass.png) | ![](https://github.com/RaviKachhwaha/CineQuake-LFE/blob/main/Simulation_output/Tran_300Hz_Bass.png) | 
 
 ## Pinout  
 
